@@ -1,0 +1,38 @@
+# Foundry
+/lib/
+/out/
+/cache/
+/broadcast/
+/coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private keys / secrets
+*.key
+*.pem
+*.secret
+*.secrets
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Solidity tooling
+forge-cache/
